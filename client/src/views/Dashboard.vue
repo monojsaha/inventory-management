@@ -744,12 +744,12 @@ export default {
 }
 
 .section-title {
-  font-size: 1rem;
-  font-weight: 600;
-  color: #475569;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #94a3b8;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-bottom: 1rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.875rem;
 }
 
 .kpi-grid {
@@ -759,10 +759,17 @@ export default {
 }
 
 .kpi-card {
-  background: white;
+  background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  padding: 1rem;
+  border-radius: 12px;
+  padding: 1.125rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
 }
 
 .kpi-header {
@@ -770,40 +777,42 @@ export default {
 }
 
 .kpi-label {
-  font-size: 0.813rem;
+  font-size: 0.6875rem;
   font-weight: 600;
-  color: #64748b;
+  color: #94a3b8;
   text-transform: uppercase;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.08em;
 }
 
 .kpi-value {
-  font-size: 2rem;
+  font-size: 1.75rem;
   font-weight: 700;
   color: #0f172a;
-  margin-bottom: 0.5rem;
-  letter-spacing: -0.025em;
+  margin-top: 0.5rem;
+  margin-bottom: 0.375rem;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
 }
 
 .kpi-goal {
-  font-size: 0.813rem;
-  color: #64748b;
+  font-size: 0.75rem;
+  color: #94a3b8;
   margin-bottom: 0.75rem;
 }
 
 .kpi-progress-bar {
   width: 100%;
-  height: 6px;
+  height: 4px;
   background: #f1f5f9;
-  border-radius: 3px;
+  border-radius: 2px;
   overflow: hidden;
 }
 
 .kpi-progress {
   height: 100%;
   background: #3b82f6;
-  border-radius: 3px;
-  transition: width 0.6s ease;
+  border-radius: 2px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .kpi-progress.success {
@@ -815,6 +824,10 @@ export default {
   grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
   margin-bottom: 1.5rem;
+}
+
+.chart-card {
+  border-radius: 12px;
 }
 
 .chart-card.full-width {
@@ -905,8 +918,8 @@ export default {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: 0.875rem;
-  color: #475569;
+  font-size: 0.75rem;
+  color: #64748b;
   font-weight: 500;
 }
 
@@ -927,11 +940,11 @@ export default {
 }
 
 .health-metric-label {
-  font-size: 0.688rem;
-  color: #64748b;
+  font-size: 0.6875rem;
+  color: #94a3b8;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
 }
 
 .health-metric-value {
@@ -1237,35 +1250,35 @@ export default {
 }
 
 .po-button {
-  padding: 0.5rem 1rem;
-  border: none;
-  border-radius: 6px;
-  font-size: 0.813rem;
+  padding: 0.3125rem 0.75rem;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  font-size: 0.75rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s ease;
-  white-space: nowrap;
+  transition: all 0.15s ease;
+  letter-spacing: 0.01em;
 }
 
 .po-button.create {
-  background: #3b82f6;
-  color: white;
+  background: #f0fdf4;
+  color: #166534;
+  border-color: #bbf7d0;
 }
 
 .po-button.create:hover {
-  background: #2563eb;
-  transform: translateY(-1px);
-  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+  background: #dcfce7;
+  border-color: #86efac;
 }
 
 .po-button.view {
-  background: #64748b;
-  color: white;
+  background: #eff6ff;
+  color: #1e40af;
+  border-color: #bfdbfe;
 }
 
 .po-button.view:hover {
-  background: #475569;
-  transform: translateY(-1px);
-  box-shadow: 0 2px 4px rgba(100, 116, 139, 0.3);
+  background: #dbeafe;
+  border-color: #93c5fd;
 }
 </style>
